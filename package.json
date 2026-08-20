@@ -1,0 +1,11 @@
+{
+  "name": "javascript-es6-refresher",
+  "version": "1.0.0",
+  "description": "Hands-on examples of JavaScript ES2015 (ES6) through ES2025 features",
+  "type": "module",
+  "scripts": {
+    "example": "node"
+  },
+  "keywords": ["javascript", "es6", "es2015", "ecmascript", "learning"],
+  "license": "MIT"
+}
